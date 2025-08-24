@@ -1,9 +1,9 @@
-Katalon Purchase Flow Automation
+## Katalon Purchase Flow Automation
 
 This project contains automated tests developed with Katalon Studio.
 The goal is to simulate and validate a complete purchase flow, ensuring the critical functionalities of the checkout process work as expected.
 
-Features Tested
+## Features Tested
 
 Product Selection → Add items to the cart.
 
@@ -13,7 +13,7 @@ Checkout Process → Confirm that the order can be successfully placed.
 
 Assertions → Ensure the correct values are displayed and the flow behaves as expected.
 
-Technologies Used
+## Technologies Used
 
 Katalon Studio (Groovy-based scripting)
 
@@ -21,7 +21,7 @@ Gradle for build management
 
 Page Object Model (POM) for test organization
 
-Project Structure
+## Project Structure
 
 Include/ → Configurations and custom keywords.
 
@@ -31,7 +31,7 @@ Scripts/ → Test scripts (purchase flow and validations).
 
 Test Suites/ → Organized execution of test cases.
 
-How to Run
+## How to Run
 
 Clone the repository.
 
